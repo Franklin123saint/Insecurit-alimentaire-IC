@@ -1,0 +1,1401 @@
+{
+ "date": "2026-12-16",
+ "menages": [
+  {
+   "id": "K01",
+   "id_origine": "M01",
+   "ligne": 1,
+   "quartier": "Foto",
+   "individus": [
+    {
+     "age": 20,
+     "sexe": "M",
+     "instruction": "Supérieur",
+     "activite": "Retraité",
+     "chef": true
+    },
+    {
+     "age": 16,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 14,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 45,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 18,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    }
+   ],
+   "statut_chef": "saisi",
+   "explication_chef": "un seul chef coché dans Kobo",
+   "nb_chefs_coches": 1,
+   "revenu": {
+    "niveau": 100000.0,
+    "dep_alim": 80000.0,
+    "dep_tot": 110000.0,
+    "sources": "Agriculture / élevage Salaire"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    }
+   ],
+   "diversite": 8,
+   "sca": 59.0,
+   "hfias_reponses": [
+    0,
+    1,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 0,
+    "emprunt": 0,
+    "portions": 0,
+    "adultes": 0,
+    "repas": 0
+   },
+   "facteurs": [],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K02",
+   "id_origine": "M01",
+   "ligne": 2,
+   "quartier": "Petground",
+   "individus": [
+    {
+     "age": 20,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": true
+    }
+   ],
+   "statut_chef": "déduit",
+   "explication_chef": "ménage d'une seule personne",
+   "nb_chefs_coches": 0,
+   "revenu": {
+    "niveau": 2000000.0,
+    "dep_alim": 150000.0,
+    "dep_tot": 375000.0,
+    "sources": "Artisanat / petits métiers"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 8,
+   "sca": 43.5,
+   "hfias_reponses": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 3,
+    "emprunt": 0,
+    "portions": 0,
+    "adultes": 0,
+    "repas": 0
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Hausse des prix"
+    },
+    {
+     "categorie": "sanitaire",
+     "degre": 3,
+     "choc": true,
+     "description": "Maladie d'un membre"
+    },
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Décès d'un membre"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K03",
+   "id_origine": "M00",
+   "ligne": 3,
+   "quartier": "Foto",
+   "individus": [
+    {
+     "age": 54,
+     "sexe": "M",
+     "instruction": "Supérieur",
+     "activite": "Autre",
+     "chef": true
+    }
+   ],
+   "statut_chef": "saisi",
+   "explication_chef": "un seul chef coché dans Kobo",
+   "nb_chefs_coches": 1,
+   "revenu": {
+    "niveau": 100000.0,
+    "dep_alim": 20000.0,
+    "dep_tot": 77000.0,
+    "sources": "Salaire"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 8,
+   "sca": 58.0,
+   "hfias_reponses": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 0,
+    "emprunt": 0,
+    "portions": 0,
+    "adultes": 0,
+    "repas": 0
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Hausse des prix"
+    },
+    {
+     "categorie": "agricole",
+     "degre": 3,
+     "choc": true,
+     "description": "Mauvaise récolte"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K04",
+   "id_origine": "M07",
+   "ligne": 4,
+   "quartier": "Irade",
+   "individus": [
+    {
+     "age": 20,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 26,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 27,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 30,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 11,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 66,
+     "sexe": "M",
+     "instruction": "Aucun",
+     "activite": "Retraité",
+     "chef": true
+    },
+    {
+     "age": 56,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    }
+   ],
+   "statut_chef": "saisi",
+   "explication_chef": "un seul chef coché dans Kobo",
+   "nb_chefs_coches": 1,
+   "revenu": {
+    "niveau": 200000.0,
+    "dep_alim": 50000.0,
+    "dep_tot": 150000.0,
+    "sources": "Salaire"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante toute l'année"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 8,
+   "sca": 82.5,
+   "hfias_reponses": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 4,
+    "emprunt": 0,
+    "portions": 3,
+    "adultes": 1,
+    "repas": 0
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Hausse des prix"
+    },
+    {
+     "categorie": "sanitaire",
+     "degre": 3,
+     "choc": true,
+     "description": "Maladie d'un membre"
+    },
+    {
+     "categorie": "agricole",
+     "degre": 3,
+     "choc": true,
+     "description": "Mauvaise récolte"
+    }
+   ],
+   "assistance": [
+    {
+     "type": "Aide financière",
+     "source": "Famille / proches",
+     "date": "2026-11-01"
+    }
+   ],
+   "source": "kobo"
+  },
+  {
+   "id": "K05",
+   "id_origine": "M06",
+   "ligne": 6,
+   "quartier": "Foreke",
+   "individus": [
+    {
+     "age": 45,
+     "sexe": "M",
+     "instruction": "Supérieur",
+     "activite": "Salarié (public ou privé)",
+     "chef": true
+    },
+    {
+     "age": 23,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 25,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 11,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 15,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 22,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    }
+   ],
+   "statut_chef": "saisi",
+   "explication_chef": "un seul chef coché dans Kobo",
+   "nb_chefs_coches": 1,
+   "revenu": {
+    "niveau": 150000.0,
+    "dep_alim": 30000.0,
+    "dep_tot": 60000.0,
+    "sources": "Agriculture / élevage Commerce Salaire"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "élevage",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 8,
+   "sca": 71.0,
+   "hfias_reponses": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "strategies": {
+    "moins_preferes": 3,
+    "emprunt": 0,
+    "portions": 3,
+    "adultes": 0,
+    "repas": 4
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Hausse des prix"
+    },
+    {
+     "categorie": "sanitaire",
+     "degre": 3,
+     "choc": true,
+     "description": "Maladie d'un membre"
+    },
+    {
+     "categorie": "agricole",
+     "degre": 3,
+     "choc": true,
+     "description": "Mauvaise récolte"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K06",
+   "id_origine": "M03",
+   "ligne": 7,
+   "quartier": "Cours suprême",
+   "individus": [
+    {
+     "age": 20,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": true
+    },
+    {
+     "age": 17,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 15,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 8,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 4,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 13,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 1,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    }
+   ],
+   "statut_chef": "présumé",
+   "explication_chef": "plus âgé des adultes (20 ans) parmi les 7 membres (aucun chef coché)",
+   "nb_chefs_coches": 0,
+   "revenu": {
+    "niveau": 3000000.0,
+    "dep_alim": 150000.0,
+    "dep_tot": 375000.0,
+    "sources": "Artisanat / petits métiers"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 6,
+   "sca": 23.0,
+   "hfias_reponses": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 0,
+    "emprunt": 0,
+    "portions": 0,
+    "adultes": 0,
+    "repas": 0
+   },
+   "facteurs": [
+    {
+     "categorie": "sanitaire",
+     "degre": 3,
+     "choc": true,
+     "description": "Maladie d'un membre"
+    },
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Décès d'un membre"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K07",
+   "id_origine": "M01",
+   "ligne": 8,
+   "quartier": "Keleng yaguem",
+   "individus": [
+    {
+     "age": 20,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": true
+    }
+   ],
+   "statut_chef": "déduit",
+   "explication_chef": "ménage d'une seule personne",
+   "nb_chefs_coches": 0,
+   "revenu": {
+    "niveau": 20000.0,
+    "dep_alim": 10000.0,
+    "dep_tot": 20000.0,
+    "sources": "Agriculture / élevage Commerce Artisanat / petits métiers Transferts de proches"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "élevage",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 7,
+   "sca": 38.0,
+   "hfias_reponses": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "strategies": {
+    "moins_preferes": 2,
+    "emprunt": 0,
+    "portions": 1,
+    "adultes": 1,
+    "repas": 2
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Hausse des prix"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K08",
+   "id_origine": "M01",
+   "ligne": 9,
+   "quartier": "Pedgraud",
+   "individus": [
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    },
+    {
+     "age": 21,
+     "sexe": "F",
+     "instruction": "Supérieur",
+     "activite": "Commerçant",
+     "chef": false
+    }
+   ],
+   "statut_chef": "non identifié",
+   "explication_chef": "22 candidats de même âge (21 ans) parmi les 22 chefs cochés",
+   "nb_chefs_coches": 22,
+   "revenu": {
+    "niveau": 250000.0,
+    "dep_alim": 95000.0,
+    "dep_tot": 110000.0,
+    "sources": "Commerce"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "élevage",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 8,
+   "sca": 55.5,
+   "hfias_reponses": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "strategies": {
+    "moins_preferes": 2,
+    "emprunt": 1,
+    "portions": 1,
+    "adultes": 2,
+    "repas": 2
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Hausse des prix"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K09",
+   "id_origine": "M01",
+   "ligne": 10,
+   "quartier": "Tsinkop",
+   "individus": [
+    {
+     "age": 48,
+     "sexe": "M",
+     "instruction": "Secondaire",
+     "activite": "Journalier / emploi informel",
+     "chef": true
+    },
+    {
+     "age": 43,
+     "sexe": "F",
+     "instruction": "Secondaire",
+     "activite": "Artisan / petit métier",
+     "chef": false
+    },
+    {
+     "age": 22,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 20,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 18,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 15,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 12,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 8,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 6,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 2,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    }
+   ],
+   "statut_chef": "présumé",
+   "explication_chef": "plus âgé des adultes (48 ans) parmi les 2 chefs cochés",
+   "nb_chefs_coches": 2,
+   "revenu": {
+    "niveau": 100000.0,
+    "dep_alim": 50000.0,
+    "dep_tot": 50000.0,
+    "sources": "Artisanat / petits métiers"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    }
+   ],
+   "diversite": 8,
+   "sca": 48.0,
+   "hfias_reponses": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 0,
+    "emprunt": 0,
+    "portions": 0,
+    "adultes": 0,
+    "repas": 0
+   },
+   "facteurs": [],
+   "assistance": [
+    {
+     "type": "Aide financière",
+     "source": "Famille / proches",
+     "date": "2026-12-01"
+    }
+   ],
+   "source": "kobo"
+  },
+  {
+   "id": "K10",
+   "id_origine": "M01",
+   "ligne": 11,
+   "quartier": "Tsinkop",
+   "individus": [
+    {
+     "age": 19,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 18,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 16,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 14,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 12,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 10,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 9,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 7,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 5,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 53,
+     "sexe": "M",
+     "instruction": "Supérieur",
+     "activite": "Salarié (public ou privé)",
+     "chef": true
+    }
+   ],
+   "statut_chef": "saisi",
+   "explication_chef": "un seul chef coché dans Kobo",
+   "nb_chefs_coches": 1,
+   "revenu": {
+    "niveau": 100000.0,
+    "dep_alim": 350000.0,
+    "dep_tot": 500000.0,
+    "sources": "Agriculture / élevage"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante toute l'année"
+    }
+   ],
+   "diversite": 3,
+   "sca": 20.0,
+   "hfias_reponses": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 0,
+    "emprunt": 0,
+    "portions": 1,
+    "adultes": 0,
+    "repas": 0
+   },
+   "facteurs": [
+    {
+     "categorie": "sanitaire",
+     "degre": 3,
+     "choc": true,
+     "description": "Maladie d'un membre"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K11",
+   "id_origine": "M06",
+   "ligne": 12,
+   "quartier": "Ngui",
+   "individus": [
+    {
+     "age": 19,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 38,
+     "sexe": "F",
+     "instruction": "Secondaire",
+     "activite": "Salarié (public ou privé)",
+     "chef": true
+    },
+    {
+     "age": 8,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 3,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 3,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 3,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    }
+   ],
+   "statut_chef": "saisi",
+   "explication_chef": "un seul chef coché dans Kobo",
+   "nb_chefs_coches": 1,
+   "revenu": {
+    "niveau": 200000.0,
+    "dep_alim": 70000.0,
+    "dep_tot": 100000.0,
+    "sources": "Agriculture / élevage Commerce Salaire Transferts de proches"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 8,
+   "sca": 57.5,
+   "hfias_reponses": [
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 4,
+    "emprunt": 2,
+    "portions": 0,
+    "adultes": 0,
+    "repas": 1
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Hausse des prix"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K12",
+   "id_origine": "M01",
+   "ligne": 14,
+   "quartier": "Foreke",
+   "individus": [
+    {
+     "age": 23,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": true
+    }
+   ],
+   "statut_chef": "déduit",
+   "explication_chef": "ménage d'une seule personne",
+   "nb_chefs_coches": 0,
+   "revenu": {
+    "niveau": 25000.0,
+    "dep_alim": 15000.0,
+    "dep_tot": 25000.0,
+    "sources": "Agriculture / élevage"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "Suffisante une partie de l'année"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 7,
+   "sca": 27.0,
+   "hfias_reponses": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 3,
+    "emprunt": 1,
+    "portions": 1,
+    "adultes": 1,
+    "repas": 1
+   },
+   "facteurs": [],
+   "assistance": [],
+   "source": "kobo"
+  },
+  {
+   "id": "K13",
+   "id_origine": "M01",
+   "ligne": 15,
+   "quartier": "Ministre bafou",
+   "individus": [
+    {
+     "age": 54,
+     "sexe": "M",
+     "instruction": "Secondaire",
+     "activite": "Commerçant",
+     "chef": true
+    },
+    {
+     "age": 35,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 19,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 18,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 14,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 14,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 14,
+     "sexe": "F",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    },
+    {
+     "age": 15,
+     "sexe": "M",
+     "instruction": "non renseigné",
+     "activite": "non renseigné",
+     "chef": false
+    }
+   ],
+   "statut_chef": "saisi",
+   "explication_chef": "un seul chef coché dans Kobo",
+   "nb_chefs_coches": 1,
+   "revenu": {
+    "niveau": 400000.0,
+    "dep_alim": 100000.0,
+    "dep_tot": 350000.0,
+    "sources": "Commerce"
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre cultivable",
+     "disponibilite": "nan"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "élevage",
+     "disponibilite": "déclaré"
+    }
+   ],
+   "diversite": 6,
+   "sca": 24.0,
+   "hfias_reponses": [
+    1,
+    2,
+    2,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "strategies": {
+    "moins_preferes": 4,
+    "emprunt": 0,
+    "portions": 0,
+    "adultes": 2,
+    "repas": 2
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "degre": 2,
+     "choc": true,
+     "description": "Hausse des prix"
+    }
+   ],
+   "assistance": [],
+   "source": "kobo"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+PREFIX va: <http://www.univ-dschang.cm/ontologies/vulnerabilite-alimentaire#>
+# QC1 | Quels sont les ménages concernés par l'évaluation dans chaque quartier ?
+SELECT ?quartier ?menage WHERE { ?m a va:Menage ; va:identifiant ?menage ; va:resideDans ?q . ?q va:nomQuartier ?quartier } ORDER BY ?quartier ?menage
+# QC2 | Caractéristiques sociodémographiques d'un ménage
+SELECT ?menage ?taille ?enfants5 ?age ?sexe ?instruction ?activite ?chef WHERE { ?m a va:Menage ; va:identifiant ?menage ; va:tailleMenage ?taille ; va:nbEnfantsMoins5 ?enfants5 ; va:estComposeDe ?i . ?i va:age ?age ; va:sexe ?sexe ; va:niveauInstruction ?instruction ; va:activite ?activite ; va:estChefDeMenage ?chef } ORDER BY ?menage DESC(?chef) DESC(?age)
+# QC3 | Principales sources de revenus du ménage
+SELECT ?menage ?sources ?niveau ?partAlimentaire WHERE { ?m a va:Menage ; va:identifiant ?menage ; va:possede ?c . ?c va:sourcesRevenus ?sources ; va:niveauRevenu ?niveau ; va:partDepensesAlimentaires ?partAlimentaire } ORDER BY ?menage
+# QC4 | Ressources économiques et alimentaires dont dispose le ménage
+SELECT ?menage ?categorie ?type ?disponibilite WHERE { ?m a va:Menage ; va:identifiant ?menage ; va:disposeDe ?r . ?r va:typeRessource ?type ; va:disponibilite ?disponibilite . BIND(IF(EXISTS { ?r a va:RessourceEconomique }, "économique", "alimentaire") AS ?categorie) } ORDER BY ?menage ?categorie
+# QC5 | Situation alimentaire d'un ménage (valeur et classe des trois indicateurs)
+SELECT ?menage ?indicateur ?valeur ?classe WHERE { ?e a va:Evaluation ; va:concerne ?m ; va:comprend ?me . ?m va:identifiant ?menage . ?me va:porteSur ?i ; va:valeur ?valeur ; va:classe ?classe . ?i va:nom ?indicateur } ORDER BY ?menage ?indicateur
+# QC6 | Diversité alimentaire du ménage (nombre de groupes d'aliments consommés sur 8)
+SELECT ?menage ?groupesConsommes WHERE { ?m a va:Menage ; va:identifiant ?menage ; va:diversiteAlimentaire ?groupesConsommes } ORDER BY ?menage
+# QC7 | Score de Consommation Alimentaire (SCA)
+SELECT ?menage ?sca ?classe WHERE { ?e va:concerne ?m ; va:comprend ?me . ?m va:identifiant ?menage . ?me va:porteSur va:Ind_SCA ; va:valeur ?sca ; va:classe ?classe } ORDER BY ?menage
+# QC8 | Difficultés d'accès à la nourriture (HFIAS)
+SELECT ?menage ?hfias ?classe WHERE { ?e va:concerne ?m ; va:comprend ?me . ?m va:identifiant ?menage . ?me va:porteSur va:Ind_HFIAS ; va:valeur ?hfias ; va:classe ?classe } ORDER BY ?menage
+# QC9 | Stratégies adoptées en cas de manque de nourriture (rCSI)
+SELECT ?menage ?strategie ?nbJours ?poids WHERE { ?m a va:Menage ; va:identifiant ?menage ; va:adopte ?a . ?a va:nbJours ?nbJours ; va:deStrategie ?s . ?s va:intitule ?strategie ; va:poidsRCSI ?poids } ORDER BY ?menage DESC(?nbJours)
+# QC10 | Facteurs rendant un ménage vulnérable
+SELECT ?menage ?categorie ?description ?degre WHERE { ?m a va:Menage ; va:identifiant ?menage ; va:estExposeA ?f . ?f va:categorie ?categorie ; va:description ?description ; va:degreInfluence ?degre } ORDER BY ?menage DESC(?degre)
+# QC11 | Niveau de vulnérabilité alimentaire d'un ménage
+SELECT ?menage ?niveau ?rang WHERE { ?e a va:Evaluation ; va:concerne ?m ; va:determine ?n . ?m va:identifiant ?menage . ?n va:libelle ?niveau ; va:rang ?rang } ORDER BY ?menage
+# QC12 | Indicateurs et règles qui déterminent ce niveau
+SELECT ?menage ?indicateur ?classe (GROUP_CONCAT(DISTINCT ?regle ; separator=", ") AS ?regles) WHERE { ?e a va:Evaluation ; va:concerne ?m ; va:comprend ?me ; va:applique ?g . ?m va:identifiant ?menage . ?me va:porteSur ?i ; va:classe ?classe . ?i va:nom ?indicateur . ?g va:identifiant ?regle . FILTER(STR(?regle) IN ("R5","R6","R7")) } GROUP BY ?menage ?indicateur ?classe ORDER BY ?menage ?indicateur
+# QC13 | Facteurs qui contribuent le plus à la vulnérabilité (degré maximal du ménage)
+SELECT ?menage ?categorie ?description ?degre WHERE { ?m a va:Menage ; va:identifiant ?menage ; va:estExposeA ?f . ?f va:categorie ?categorie ; va:description ?description ; va:degreInfluence ?degre . FILTER NOT EXISTS { ?m va:estExposeA ?f2 . ?f2 va:degreInfluence ?d2 . FILTER(?d2 > ?degre) } } ORDER BY ?menage ?categorie
+# QC14 | Ménages nécessitant une attention prioritaire, par quartier
+SELECT ?quartier ?menage ?niveau ?rang WHERE { ?e a va:Evaluation ; va:concerne ?m ; va:determine ?n . ?m va:identifiant ?menage ; va:resideDans ?q . ?q va:nomQuartier ?quartier . ?n va:libelle ?niveau ; va:rang ?rang } ORDER BY ?quartier DESC(?rang) ?menage
+# QC15 | Pourquoi un ménage est-il considéré comme vulnérable ? (justification)
+SELECT ?menage ?justification WHERE { ?e a va:Evaluation ; va:concerne ?m ; va:justification ?justification . ?m va:identifiant ?menage } ORDER BY ?menage
+# QC16 | Recommandations selon le niveau et les facteurs
+SELECT ?menage ?recommandation ?description ?structure WHERE { ?e a va:Evaluation ; va:concerne ?m ; va:propose ?r . ?m va:identifiant ?menage . ?r va:intitule ?recommandation ; va:description ?description ; va:structureCompetente ?structure } ORDER BY ?menage ?recommandation
+# QC17 | Types d'interventions et structures susceptibles d'améliorer la situation
+SELECT DISTINCT ?type ?structure WHERE { ?e a va:Evaluation ; va:propose ?r . ?r va:typeIntervention ?type ; va:structureCompetente ?structure } ORDER BY ?structure ?type

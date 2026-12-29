@@ -1,0 +1,37 @@
+{
+  "_commentaire": "Règles et seuils du système (BNF3 : modifiables sans toucher au code). Seuils à valider lors de l'enquête pilote et des entretiens (le HFIAS suit les catégories FANTA, sans borne propre).",
+  "niveaux": {"1": "Faible", "2": "Moyen", "3": "Élevé", "4": "Critique"},
+  "classification": {
+    "R2_SCA":   {"source": "PAM", "bandes": [{"max": 21, "classe": 4}, {"max": 35, "classe": 3}, {"max": null, "classe": 1}]},
+    "R3_HFIAS": {"source": "FANTA, Coates, Swindale et Bilinsky (2007) : catégories HFIAP calculées à partir des réponses aux 9 questions", "methode": "categories_fanta",
+                 "_lecture": "chaque couple [question, fréquence minimale] ; fréquence : 0 jamais, 1 rarement, 2 parfois, 3 souvent ; la première classe dont une condition est vraie l'emporte (4 puis 3 puis 2)",
+                 "regles": [{"classe": 4, "si_une_de": [[5, 3], [6, 3], [7, 1], [8, 1], [9, 1]]},
+                            {"classe": 3, "si_une_de": [[3, 2], [4, 2], [5, 1], [6, 1]]},
+                            {"classe": 2, "si_une_de": [[1, 2], [2, 1], [3, 1], [4, 1]]}],
+                 "classe_par_defaut": 1},
+    "R4_RCSI":  {"source": "seuils usuels ; borne 9 à valider", "bandes": [{"max": 3, "classe": 1}, {"max": 9, "classe": 2}, {"max": 18, "classe": 3}, {"max": null, "classe": 4}]}
+  },
+  "R1": {"seuil_part_alimentaire": 0.65, "categorie": "économique", "degre": 3},
+  "R6": {"classe_critique": 4, "rcsi_min": 19},
+  "R7": {"nb_min_facteurs": 3, "degre_min": 3},
+  "strategies_rcsi": {
+    "moins_preferes": {"intitule": "Consommer des aliments moins préférés", "poids": 1},
+    "emprunt":        {"intitule": "Emprunter de la nourriture", "poids": 2},
+    "portions":       {"intitule": "Réduire les portions", "poids": 1},
+    "adultes":        {"intitule": "Restreindre la consommation des adultes au profit des enfants", "poids": 3},
+    "repas":          {"intitule": "Réduire le nombre de repas", "poids": 1}
+  },
+  "recommandations_niveau": {
+    "1": {"intitule": "Suivi de routine", "description": "Maintenir le suivi et la sensibilisation nutritionnelle", "type": "suivi", "structure": "Commune de Dschang"},
+    "2": {"intitule": "Suivi rapproché", "description": "Sensibilisation à la diversification alimentaire et suivi régulier", "type": "sensibilisation", "structure": "MINADER"},
+    "3": {"intitule": "Appui ciblé", "description": "Inscription sur la liste des ménages prioritaires et appui ciblé", "type": "appui", "structure": "MINAS / Commune de Dschang"},
+    "4": {"intitule": "Orientation prioritaire MINAS", "description": "Orientation prioritaire vers le MINAS pour une assistance alimentaire", "type": "assistance alimentaire", "structure": "MINAS"}
+  },
+  "recommandations_facteur": {
+    "économique": {"intitule": "Appui aux revenus", "description": "Appui aux activités génératrices de revenus ou filets sociaux", "type": "appui économique", "structure": "MINAS / Commune de Dschang"},
+    "agricole":   {"intitule": "Appui en intrants", "description": "Appui en intrants agricoles", "type": "appui agricole", "structure": "MINADER"},
+    "élevage":    {"intitule": "Appui à l'élevage", "description": "Appui technique et sanitaire à l'élevage", "type": "appui élevage", "structure": "MINEPIA"},
+    "sanitaire":  {"intitule": "Orientation sanitaire", "description": "Orientation vers une structure de santé et appui nutritionnel", "type": "appui sanitaire", "structure": "Structure sanitaire locale"},
+    "choc":       {"intitule": "Assistance temporaire", "description": "Assistance temporaire et suivi après un choc", "type": "assistance temporaire", "structure": "MINAS"}
+  }
+}

@@ -1,0 +1,325 @@
+{
+ "_commentaire": "DONNÉES FICTIVES de test (M01-M03 : SCA/HFIAS/rCSI du plan ; M04 ajouté pour tester R7). À remplacer par l'import Kobo. Le HFIAS est saisi par ses 9 réponses (fréquences 0 à 3) ; score et catégorie sont calculés.",
+ "date": "2026-12-09",
+ "menages": [
+  {
+   "id": "M01",
+   "quartier": "Foto",
+   "individus": [
+    {
+     "age": 45,
+     "sexe": "M",
+     "instruction": "secondaire",
+     "activite": "commerçant",
+     "chef": true
+    },
+    {
+     "age": 40,
+     "sexe": "F",
+     "instruction": "primaire",
+     "activite": "commerçante",
+     "chef": false
+    },
+    {
+     "age": 12,
+     "sexe": "F",
+     "instruction": "primaire",
+     "activite": "élève",
+     "chef": false
+    }
+   ],
+   "revenu": {
+    "sources": "commerce",
+    "niveau": 120000,
+    "dep_alim": 48000,
+    "dep_tot": 120000
+   },
+   "ressources": [
+    {
+     "classe": "RessourceEconomique",
+     "type": "épargne",
+     "disponibilite": "permanente"
+    },
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "permanente"
+    }
+   ],
+   "diversite": 8,
+   "sca": 59,
+   "strategies": {
+    "moins_preferes": 0,
+    "emprunt": 0,
+    "portions": 0,
+    "adultes": 0,
+    "repas": 0
+   },
+   "facteurs": [],
+   "assistance": [],
+   "hfias_reponses": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "M02",
+   "quartier": "Foréké",
+   "individus": [
+    {
+     "age": 38,
+     "sexe": "F",
+     "instruction": "primaire",
+     "activite": "agricultrice",
+     "chef": true
+    },
+    {
+     "age": 9,
+     "sexe": "M",
+     "instruction": "primaire",
+     "activite": "élève",
+     "chef": false
+    },
+    {
+     "age": 6,
+     "sexe": "F",
+     "instruction": "primaire",
+     "activite": "élève",
+     "chef": false
+    },
+    {
+     "age": 3,
+     "sexe": "M",
+     "instruction": "aucun",
+     "activite": "aucune",
+     "chef": false
+    }
+   ],
+   "revenu": {
+    "sources": "agriculture",
+    "niveau": 100000,
+    "dep_alim": 70000,
+    "dep_tot": 100000
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "terre",
+     "disponibilite": "saisonnière"
+    }
+   ],
+   "diversite": 5,
+   "sca": 33,
+   "strategies": {
+    "moins_preferes": 4,
+    "emprunt": 2,
+    "portions": 2,
+    "adultes": 1,
+    "repas": 1
+   },
+   "facteurs": [
+    {
+     "categorie": "agricole",
+     "description": "Rendements en baisse",
+     "degre": 2,
+     "choc": false
+    }
+   ],
+   "assistance": [],
+   "hfias_reponses": [
+    2,
+    2,
+    3,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "M03",
+   "quartier": "Tsinkop",
+   "individus": [
+    {
+     "age": 52,
+     "sexe": "M",
+     "instruction": "aucun",
+     "activite": "sans emploi",
+     "chef": true
+    },
+    {
+     "age": 47,
+     "sexe": "F",
+     "instruction": "primaire",
+     "activite": "aucune",
+     "chef": false
+    },
+    {
+     "age": 14,
+     "sexe": "M",
+     "instruction": "secondaire",
+     "activite": "élève",
+     "chef": false
+    },
+    {
+     "age": 7,
+     "sexe": "F",
+     "instruction": "primaire",
+     "activite": "élève",
+     "chef": false
+    },
+    {
+     "age": 4,
+     "sexe": "M",
+     "instruction": "aucun",
+     "activite": "aucune",
+     "chef": false
+    }
+   ],
+   "revenu": {
+    "sources": "travail occasionnel",
+    "niveau": 50000,
+    "dep_alim": 40000,
+    "dep_tot": 50000
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "aucune production",
+     "disponibilite": "nulle"
+    }
+   ],
+   "diversite": 3,
+   "sca": 16,
+   "strategies": {
+    "moins_preferes": 7,
+    "emprunt": 5,
+    "portions": 4,
+    "adultes": 4,
+    "repas": 3
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "description": "Perte d'emploi",
+     "degre": 3,
+     "choc": true
+    },
+    {
+     "categorie": "sanitaire",
+     "description": "Maladie chronique d'un membre",
+     "degre": 3,
+     "choc": false
+    }
+   ],
+   "assistance": [
+    {
+     "type": "aide alimentaire",
+     "source": "Commune de Dschang",
+     "date": "2026-10-15"
+    }
+   ],
+   "hfias_reponses": [
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "M04",
+   "quartier": "Foto",
+   "individus": [
+    {
+     "age": 35,
+     "sexe": "M",
+     "instruction": "secondaire",
+     "activite": "chauffeur",
+     "chef": true
+    },
+    {
+     "age": 33,
+     "sexe": "F",
+     "instruction": "secondaire",
+     "activite": "aucune",
+     "chef": false
+    },
+    {
+     "age": 2,
+     "sexe": "F",
+     "instruction": "aucun",
+     "activite": "aucune",
+     "chef": false
+    }
+   ],
+   "revenu": {
+    "sources": "transport",
+    "niveau": 120000,
+    "dep_alim": 66000,
+    "dep_tot": 120000
+   },
+   "ressources": [
+    {
+     "classe": "RessourceAlimentaire",
+     "type": "jardin",
+     "disponibilite": "saisonnière"
+    }
+   ],
+   "diversite": 6,
+   "sca": 40,
+   "strategies": {
+    "moins_preferes": 3,
+    "emprunt": 0,
+    "portions": 3,
+    "adultes": 0,
+    "repas": 0
+   },
+   "facteurs": [
+    {
+     "categorie": "choc",
+     "description": "Perte d'emploi",
+     "degre": 3,
+     "choc": true
+    },
+    {
+     "categorie": "agricole",
+     "description": "Mauvaise récolte",
+     "degre": 3,
+     "choc": false
+    },
+    {
+     "categorie": "sanitaire",
+     "description": "Maladie",
+     "degre": 3,
+     "choc": false
+    }
+   ],
+   "assistance": [],
+   "hfias_reponses": [
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

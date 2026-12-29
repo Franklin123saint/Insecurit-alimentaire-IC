@@ -1,0 +1,1361 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.univ-dschang.cm/ontologies/vulnerabilite-alimentaire"
+         xmlns="http://www.univ-dschang.cm/ontologies/vulnerabilite-alimentaire#">
+
+<owl:Ontology rdf:about="http://www.univ-dschang.cm/ontologies/vulnerabilite-alimentaire"/>
+
+<owl:ObjectProperty rdf:about="#resideDans">
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="#Quartier"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">réside dans</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#estComposeDe">
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="#Individu"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">est composé de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#possede">
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">possède</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#disposeDe">
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="#Ressource"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dispose de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#estExposeA">
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="#FacteurVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">est exposé à</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#adopte">
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="#AdoptionStrategie"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">adopte</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#deStrategie">
+  <rdfs:domain rdf:resource="#AdoptionStrategie"/>
+  <rdfs:range rdf:resource="#StrategieAdaptation"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">de la stratégie</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#aRecu">
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="#Assistance"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a reçu</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#concerne">
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="#Menage"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">concerne</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#comprend">
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="#MesureIndicateur"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">comprend</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#porteSur">
+  <rdfs:domain rdf:resource="#MesureIndicateur"/>
+  <rdfs:range rdf:resource="#IndicateurAlimentaire"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">porte sur</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#prendEnCompte">
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="#FacteurVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">prend en compte</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#applique">
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="#Regle"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">applique</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#determine">
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="#NiveauVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">détermine</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#propose">
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="#Recommandation"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">propose</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#estAdapteeA">
+  <rdfs:domain rdf:resource="#Recommandation"/>
+  <rdfs:range rdf:resource="#NiveauVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">est adaptée à</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#cible">
+  <rdfs:domain rdf:resource="#Recommandation"/>
+  <rdfs:range rdf:resource="#FacteurVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cible</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#identifiant">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#tailleMenage">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nbEnfantsMoins5">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#diversiteAlimentaire">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#age">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Individu"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#sexe">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Individu"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#niveauInstruction">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Individu"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#activite">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Individu"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#estChefDeMenage">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Individu"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#statutChef">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Menage"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nomQuartier">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Quartier"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#sourcesRevenus">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#niveauRevenu">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#depensesAlimentaires">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#depensesTotales">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#partDepensesAlimentaires">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#typeRessource">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Ressource"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#disponibilite">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Ressource"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#categorie">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#FacteurVulnerabilite"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#description">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#degreInfluence">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#FacteurVulnerabilite"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#intitule">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#poidsRCSI">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#StrategieAdaptation"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nbJours">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#AdoptionStrategie"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#typeAssistance">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Assistance"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#sourceAssistance">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Assistance"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#dateAssistance">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Assistance"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nom">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#IndicateurAlimentaire"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#periodeRappel">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#IndicateurAlimentaire"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#seuils">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#IndicateurAlimentaire"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#valeur">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#MesureIndicateur"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#classe">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#MesureIndicateur"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#dateMesure">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#MesureIndicateur"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#dateEvaluation">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#methode">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#justification">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Evaluation"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#enonce">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Regle"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#source">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Regle"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#libelle">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#NiveauVulnerabilite"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#rang">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#NiveauVulnerabilite"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#typeIntervention">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Recommandation"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#structureCompetente">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Recommandation"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#Menage">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ménage</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Individu">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Individu</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Quartier">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quartier</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#CaracteristiqueSocioeconomique">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CaractéristiqueSocioéconomique</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Ressource">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ressource</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#RessourceEconomique">
+  <rdfs:subClassOf rdf:resource="#Ressource"/>
+  <owl:disjointWith rdf:resource="#RessourceAlimentaire"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RessourceÉconomique</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#RessourceAlimentaire">
+  <rdfs:subClassOf rdf:resource="#Ressource"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RessourceAlimentaire</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#FacteurVulnerabilite">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FacteurVulnérabilité</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Choc">
+  <rdfs:subClassOf rdf:resource="#FacteurVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Choc</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#StrategieAdaptation">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StratégieAdaptation</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#AdoptionStrategie">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AdoptionStratégie</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Assistance">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assistance</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#IndicateurAlimentaire">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IndicateurAlimentaire</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#MesureIndicateur">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MesureIndicateur</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Evaluation">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Évaluation</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Regle">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Règle</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#NiveauVulnerabilite">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NiveauVulnérabilité</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Recommandation">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recommandation</rdfs:label>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#Faible">
+  <rdf:type rdf:resource="#NiveauVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Faible</rdfs:label>
+  <libelle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Faible</libelle>
+  <rang rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</rang>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Moyen">
+  <rdf:type rdf:resource="#NiveauVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Moyen</rdfs:label>
+  <libelle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Moyen</libelle>
+  <rang rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</rang>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Eleve">
+  <rdf:type rdf:resource="#NiveauVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Élevé</rdfs:label>
+  <libelle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Élevé</libelle>
+  <rang rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</rang>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Critique">
+  <rdf:type rdf:resource="#NiveauVulnerabilite"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Critique</rdfs:label>
+  <libelle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Critique</libelle>
+  <rang rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</rang>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ind_SCA">
+  <rdf:type rdf:resource="#IndicateurAlimentaire"/>
+  <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SCA</nom>
+  <periodeRappel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7 jours</periodeRappel>
+  <seuils rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21 / 35 (PAM)</seuils>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ind_HFIAS">
+  <rdf:type rdf:resource="#IndicateurAlimentaire"/>
+  <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HFIAS</nom>
+  <periodeRappel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4 semaines</periodeRappel>
+  <seuils rdf:datatype="http://www.w3.org/2001/XMLSchema#string">catégories FANTA (réponses aux 9 questions)</seuils>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ind_rCSI">
+  <rdf:type rdf:resource="#IndicateurAlimentaire"/>
+  <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rCSI</nom>
+  <periodeRappel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7 jours</periodeRappel>
+  <seuils rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3 / 9 / 19</seuils>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Strat_moins_preferes">
+  <rdf:type rdf:resource="#StrategieAdaptation"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Consommer des aliments moins préférés</intitule>
+  <poidsRCSI rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</poidsRCSI>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Strat_emprunt">
+  <rdf:type rdf:resource="#StrategieAdaptation"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Emprunter de la nourriture</intitule>
+  <poidsRCSI rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</poidsRCSI>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Strat_portions">
+  <rdf:type rdf:resource="#StrategieAdaptation"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Réduire les portions</intitule>
+  <poidsRCSI rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</poidsRCSI>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Strat_adultes">
+  <rdf:type rdf:resource="#StrategieAdaptation"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Restreindre la consommation des adultes au profit des enfants</intitule>
+  <poidsRCSI rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</poidsRCSI>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Strat_repas">
+  <rdf:type rdf:resource="#StrategieAdaptation"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Réduire le nombre de repas</intitule>
+  <poidsRCSI rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</poidsRCSI>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R1">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R1</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Part des dépenses alimentaires ≥ 65 % → facteur économique</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R2">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R2</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification du SCA</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R3">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R3</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification du HFIAS</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R4">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R4</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification du rCSI</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R5">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R5</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Niveau de base = moyenne des classes arrondie</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R6">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R6</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SCA pauvre et (HFIAS sévère ou rCSI ≥ 19) → critique</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R7">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R7</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">≥ 3 facteurs de degré élevé et non critique → niveau relevé d'un cran</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R8">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R8</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Niveau et facteur → recommandation associée</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#R9">
+  <rdf:type rdf:resource="#Regle"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R9</identifiant>
+  <enonce rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Traçabilité de l'évaluation</enonce>
+  <source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapitre 3, section 3.3.3</source>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#FacteurType_economique">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">économique</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type de facteur : économique</description>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#FacteurType_agricole">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">agricole</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type de facteur : agricole</description>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#FacteurType_elevage">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">élevage</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type de facteur : élevage</description>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#FacteurType_sanitaire">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sanitaire</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type de facteur : sanitaire</description>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#FacteurType_choc">
+  <rdf:type rdf:resource="#Choc"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">choc</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type de facteur : choc</description>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_niveau_Faible">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <estAdapteeA rdf:resource="#Faible"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suivi de routine</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maintenir le suivi et la sensibilisation nutritionnelle</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">suivi</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Commune de Dschang</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_niveau_Moyen">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <estAdapteeA rdf:resource="#Moyen"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suivi rapproché</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sensibilisation à la diversification alimentaire et suivi régulier</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sensibilisation</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MINADER</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_niveau_Eleve">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <estAdapteeA rdf:resource="#Eleve"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Appui ciblé</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inscription sur la liste des ménages prioritaires et appui ciblé</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">appui</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MINAS / Commune de Dschang</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_niveau_Critique">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <estAdapteeA rdf:resource="#Critique"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orientation prioritaire MINAS</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orientation prioritaire vers le MINAS pour une assistance alimentaire</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">assistance alimentaire</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MINAS</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_facteur_economique">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <cible rdf:resource="#FacteurType_economique"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Appui aux revenus</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Appui aux activités génératrices de revenus ou filets sociaux</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">appui économique</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MINAS / Commune de Dschang</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_facteur_agricole">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <cible rdf:resource="#FacteurType_agricole"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Appui en intrants</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Appui en intrants agricoles</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">appui agricole</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MINADER</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_facteur_elevage">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <cible rdf:resource="#FacteurType_elevage"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Appui à l'élevage</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Appui technique et sanitaire à l'élevage</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">appui élevage</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MINEPIA</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_facteur_sanitaire">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <cible rdf:resource="#FacteurType_sanitaire"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orientation sanitaire</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orientation vers une structure de santé et appui nutritionnel</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">appui sanitaire</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structure sanitaire locale</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Rec_facteur_choc">
+  <rdf:type rdf:resource="#Recommandation"/>
+  <cible rdf:resource="#FacteurType_choc"/>
+  <intitule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assistance temporaire</intitule>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assistance temporaire et suivi après un choc</description>
+  <typeIntervention rdf:datatype="http://www.w3.org/2001/XMLSchema#string">assistance temporaire</typeIntervention>
+  <structureCompetente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MINAS</structureCompetente>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Quartier_foto">
+  <rdf:type rdf:resource="#Quartier"/>
+  <nomQuartier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foto</nomQuartier>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foto</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01">
+  <rdf:type rdf:resource="#Menage"/>
+  <resideDans rdf:resource="#Quartier_foto"/>
+  <estComposeDe rdf:resource="#M01_I1"/>
+  <estComposeDe rdf:resource="#M01_I2"/>
+  <estComposeDe rdf:resource="#M01_I3"/>
+  <possede rdf:resource="#M01_CSE"/>
+  <disposeDe rdf:resource="#M01_Res1"/>
+  <disposeDe rdf:resource="#M01_Res2"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M01</identifiant>
+  <tailleMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</tailleMenage>
+  <nbEnfantsMoins5 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</nbEnfantsMoins5>
+  <statutChef rdf:datatype="http://www.w3.org/2001/XMLSchema#string">saisi</statutChef>
+  <diversiteAlimentaire rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</diversiteAlimentaire>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_I1">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">secondaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">commerçant</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_I2">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">commerçante</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_I3">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">élève</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_CSE">
+  <rdf:type rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <sourcesRevenus rdf:datatype="http://www.w3.org/2001/XMLSchema#string">commerce</sourcesRevenus>
+  <niveauRevenu rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120000.0</niveauRevenu>
+  <depensesAlimentaires rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">48000.0</depensesAlimentaires>
+  <depensesTotales rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120000.0</depensesTotales>
+  <partDepensesAlimentaires rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.4</partDepensesAlimentaires>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_Res1">
+  <rdf:type rdf:resource="#RessourceEconomique"/>
+  <typeRessource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">épargne</typeRessource>
+  <disponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">permanente</disponibilite>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_Res2">
+  <rdf:type rdf:resource="#RessourceAlimentaire"/>
+  <typeRessource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">jardin</typeRessource>
+  <disponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">permanente</disponibilite>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Eval_M01">
+  <rdf:type rdf:resource="#Evaluation"/>
+  <concerne rdf:resource="#M01"/>
+  <comprend rdf:resource="#M01_Mes_SCA"/>
+  <comprend rdf:resource="#M01_Mes_HFIAS"/>
+  <comprend rdf:resource="#M01_Mes_rCSI"/>
+  <applique rdf:resource="#R8"/>
+  <applique rdf:resource="#R2"/>
+  <applique rdf:resource="#R3"/>
+  <applique rdf:resource="#R9"/>
+  <applique rdf:resource="#R4"/>
+  <applique rdf:resource="#R5"/>
+  <determine rdf:resource="#Faible"/>
+  <propose rdf:resource="#Rec_niveau_Faible"/>
+  <dateEvaluation rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateEvaluation>
+  <methode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Règles R1-R9 (regles.json)</methode>
+  <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ménage M01 : niveau Faible. Mesures : SCA=59 (classe 1), HFIAS=0 (classe 1), rCSI=0 (classe 1). Facteurs : aucun. Règles déclenchées : R2, R3, R4, R5, R8, R9.</justification>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_Mes_SCA">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_SCA"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">59.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_Mes_HFIAS">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_HFIAS"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M01_Mes_rCSI">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_rCSI"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Quartier_foreke">
+  <rdf:type rdf:resource="#Quartier"/>
+  <nomQuartier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foréké</nomQuartier>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foréké</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02">
+  <rdf:type rdf:resource="#Menage"/>
+  <resideDans rdf:resource="#Quartier_foreke"/>
+  <estComposeDe rdf:resource="#M02_I1"/>
+  <estComposeDe rdf:resource="#M02_I2"/>
+  <estComposeDe rdf:resource="#M02_I3"/>
+  <estComposeDe rdf:resource="#M02_I4"/>
+  <possede rdf:resource="#M02_CSE"/>
+  <disposeDe rdf:resource="#M02_Res1"/>
+  <adopte rdf:resource="#M02_Adopt_moins_preferes"/>
+  <adopte rdf:resource="#M02_Adopt_emprunt"/>
+  <adopte rdf:resource="#M02_Adopt_portions"/>
+  <adopte rdf:resource="#M02_Adopt_adultes"/>
+  <adopte rdf:resource="#M02_Adopt_repas"/>
+  <estExposeA rdf:resource="#M02_Fact2"/>
+  <estExposeA rdf:resource="#M02_Fact1"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M02</identifiant>
+  <tailleMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</tailleMenage>
+  <nbEnfantsMoins5 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</nbEnfantsMoins5>
+  <statutChef rdf:datatype="http://www.w3.org/2001/XMLSchema#string">saisi</statutChef>
+  <diversiteAlimentaire rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</diversiteAlimentaire>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_I1">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">38</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">agricultrice</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_I2">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">élève</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_I3">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">élève</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_I4">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucun</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucune</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_CSE">
+  <rdf:type rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <sourcesRevenus rdf:datatype="http://www.w3.org/2001/XMLSchema#string">agriculture</sourcesRevenus>
+  <niveauRevenu rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100000.0</niveauRevenu>
+  <depensesAlimentaires rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">70000.0</depensesAlimentaires>
+  <depensesTotales rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100000.0</depensesTotales>
+  <partDepensesAlimentaires rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.7</partDepensesAlimentaires>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Res1">
+  <rdf:type rdf:resource="#RessourceAlimentaire"/>
+  <typeRessource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">terre</typeRessource>
+  <disponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">saisonnière</disponibilite>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Adopt_moins_preferes">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_moins_preferes"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Adopt_emprunt">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_emprunt"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Adopt_portions">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_portions"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Adopt_adultes">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_adultes"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Adopt_repas">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_repas"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Fact1">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">agricole</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rendements en baisse</description>
+  <degreInfluence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</degreInfluence>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Fact2">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">économique</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Part des dépenses alimentaires 70% ≥ 65%</description>
+  <degreInfluence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</degreInfluence>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Eval_M02">
+  <rdf:type rdf:resource="#Evaluation"/>
+  <concerne rdf:resource="#M02"/>
+  <comprend rdf:resource="#M02_Mes_SCA"/>
+  <comprend rdf:resource="#M02_Mes_HFIAS"/>
+  <comprend rdf:resource="#M02_Mes_rCSI"/>
+  <prendEnCompte rdf:resource="#M02_Fact2"/>
+  <prendEnCompte rdf:resource="#M02_Fact1"/>
+  <applique rdf:resource="#R8"/>
+  <applique rdf:resource="#R2"/>
+  <applique rdf:resource="#R3"/>
+  <applique rdf:resource="#R1"/>
+  <applique rdf:resource="#R9"/>
+  <applique rdf:resource="#R4"/>
+  <applique rdf:resource="#R5"/>
+  <determine rdf:resource="#Eleve"/>
+  <propose rdf:resource="#Rec_niveau_Eleve"/>
+  <propose rdf:resource="#Rec_facteur_agricole"/>
+  <propose rdf:resource="#Rec_facteur_economique"/>
+  <dateEvaluation rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateEvaluation>
+  <methode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Règles R1-R9 (regles.json)</methode>
+  <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ménage M02 : niveau Élevé. Mesures : SCA=33 (classe 3), HFIAS=9 (classe 3), rCSI=14 (classe 3). Facteurs : agricole (degré 2), économique (degré 3). Règles déclenchées : R1, R2, R3, R4, R5, R8, R9.</justification>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Mes_SCA">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_SCA"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">33.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Mes_HFIAS">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_HFIAS"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M02_Mes_rCSI">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_rCSI"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Quartier_tsinkop">
+  <rdf:type rdf:resource="#Quartier"/>
+  <nomQuartier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tsinkop</nomQuartier>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tsinkop</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03">
+  <rdf:type rdf:resource="#Menage"/>
+  <resideDans rdf:resource="#Quartier_tsinkop"/>
+  <estComposeDe rdf:resource="#M03_I1"/>
+  <estComposeDe rdf:resource="#M03_I2"/>
+  <estComposeDe rdf:resource="#M03_I3"/>
+  <estComposeDe rdf:resource="#M03_I4"/>
+  <estComposeDe rdf:resource="#M03_I5"/>
+  <possede rdf:resource="#M03_CSE"/>
+  <disposeDe rdf:resource="#M03_Res1"/>
+  <adopte rdf:resource="#M03_Adopt_moins_preferes"/>
+  <adopte rdf:resource="#M03_Adopt_emprunt"/>
+  <adopte rdf:resource="#M03_Adopt_portions"/>
+  <adopte rdf:resource="#M03_Adopt_adultes"/>
+  <adopte rdf:resource="#M03_Adopt_repas"/>
+  <aRecu rdf:resource="#M03_Aide1"/>
+  <estExposeA rdf:resource="#M03_Fact1"/>
+  <estExposeA rdf:resource="#M03_Fact3"/>
+  <estExposeA rdf:resource="#M03_Fact2"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M03</identifiant>
+  <tailleMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</tailleMenage>
+  <nbEnfantsMoins5 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</nbEnfantsMoins5>
+  <statutChef rdf:datatype="http://www.w3.org/2001/XMLSchema#string">saisi</statutChef>
+  <diversiteAlimentaire rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</diversiteAlimentaire>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_I1">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">52</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucun</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sans emploi</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_I2">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">47</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucune</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_I3">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">secondaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">élève</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_I4">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">élève</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_I5">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucun</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucune</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_CSE">
+  <rdf:type rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <sourcesRevenus rdf:datatype="http://www.w3.org/2001/XMLSchema#string">travail occasionnel</sourcesRevenus>
+  <niveauRevenu rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50000.0</niveauRevenu>
+  <depensesAlimentaires rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40000.0</depensesAlimentaires>
+  <depensesTotales rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50000.0</depensesTotales>
+  <partDepensesAlimentaires rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.8</partDepensesAlimentaires>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Res1">
+  <rdf:type rdf:resource="#RessourceAlimentaire"/>
+  <typeRessource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucune production</typeRessource>
+  <disponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nulle</disponibilite>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Adopt_moins_preferes">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_moins_preferes"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Adopt_emprunt">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_emprunt"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Adopt_portions">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_portions"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Adopt_adultes">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_adultes"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Adopt_repas">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_repas"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Aide1">
+  <rdf:type rdf:resource="#Assistance"/>
+  <typeAssistance rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aide alimentaire</typeAssistance>
+  <sourceAssistance rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Commune de Dschang</sourceAssistance>
+  <dateAssistance rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-15T00:00:00.000</dateAssistance>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Fact1">
+  <rdf:type rdf:resource="#Choc"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">choc</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Perte d'emploi</description>
+  <degreInfluence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</degreInfluence>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Fact2">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sanitaire</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maladie chronique d'un membre</description>
+  <degreInfluence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</degreInfluence>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Fact3">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">économique</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Part des dépenses alimentaires 80% ≥ 65%</description>
+  <degreInfluence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</degreInfluence>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Eval_M03">
+  <rdf:type rdf:resource="#Evaluation"/>
+  <concerne rdf:resource="#M03"/>
+  <comprend rdf:resource="#M03_Mes_SCA"/>
+  <comprend rdf:resource="#M03_Mes_HFIAS"/>
+  <comprend rdf:resource="#M03_Mes_rCSI"/>
+  <prendEnCompte rdf:resource="#M03_Fact1"/>
+  <prendEnCompte rdf:resource="#M03_Fact3"/>
+  <prendEnCompte rdf:resource="#M03_Fact2"/>
+  <applique rdf:resource="#R8"/>
+  <applique rdf:resource="#R3"/>
+  <applique rdf:resource="#R9"/>
+  <applique rdf:resource="#R4"/>
+  <applique rdf:resource="#R2"/>
+  <applique rdf:resource="#R1"/>
+  <applique rdf:resource="#R6"/>
+  <applique rdf:resource="#R5"/>
+  <determine rdf:resource="#Critique"/>
+  <propose rdf:resource="#Rec_niveau_Critique"/>
+  <propose rdf:resource="#Rec_facteur_choc"/>
+  <propose rdf:resource="#Rec_facteur_economique"/>
+  <propose rdf:resource="#Rec_facteur_sanitaire"/>
+  <dateEvaluation rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateEvaluation>
+  <methode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Règles R1-R9 (regles.json)</methode>
+  <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ménage M03 : niveau Critique. Mesures : SCA=16 (classe 4), HFIAS=20 (classe 4), rCSI=36 (classe 4). Facteurs : choc (degré 3), sanitaire (degré 3), économique (degré 3). Règles déclenchées : R1, R2, R3, R4, R5, R6, R8, R9.</justification>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Mes_SCA">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_SCA"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Mes_HFIAS">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_HFIAS"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M03_Mes_rCSI">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_rCSI"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">36.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04">
+  <rdf:type rdf:resource="#Menage"/>
+  <resideDans rdf:resource="#Quartier_foto"/>
+  <estComposeDe rdf:resource="#M04_I1"/>
+  <estComposeDe rdf:resource="#M04_I2"/>
+  <estComposeDe rdf:resource="#M04_I3"/>
+  <possede rdf:resource="#M04_CSE"/>
+  <disposeDe rdf:resource="#M04_Res1"/>
+  <adopte rdf:resource="#M04_Adopt_moins_preferes"/>
+  <adopte rdf:resource="#M04_Adopt_portions"/>
+  <estExposeA rdf:resource="#M04_Fact3"/>
+  <estExposeA rdf:resource="#M04_Fact1"/>
+  <estExposeA rdf:resource="#M04_Fact2"/>
+  <identifiant rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M04</identifiant>
+  <tailleMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</tailleMenage>
+  <nbEnfantsMoins5 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</nbEnfantsMoins5>
+  <statutChef rdf:datatype="http://www.w3.org/2001/XMLSchema#string">saisi</statutChef>
+  <diversiteAlimentaire rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</diversiteAlimentaire>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_I1">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">secondaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">chauffeur</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_I2">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">33</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">secondaire</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucune</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_I3">
+  <rdf:type rdf:resource="#Individu"/>
+  <age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</age>
+  <sexe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</sexe>
+  <niveauInstruction rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucun</niveauInstruction>
+  <activite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aucune</activite>
+  <estChefDeMenage rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estChefDeMenage>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_CSE">
+  <rdf:type rdf:resource="#CaracteristiqueSocioeconomique"/>
+  <sourcesRevenus rdf:datatype="http://www.w3.org/2001/XMLSchema#string">transport</sourcesRevenus>
+  <niveauRevenu rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120000.0</niveauRevenu>
+  <depensesAlimentaires rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">66000.0</depensesAlimentaires>
+  <depensesTotales rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120000.0</depensesTotales>
+  <partDepensesAlimentaires rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.55</partDepensesAlimentaires>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Res1">
+  <rdf:type rdf:resource="#RessourceAlimentaire"/>
+  <typeRessource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">jardin</typeRessource>
+  <disponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">saisonnière</disponibilite>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Adopt_moins_preferes">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_moins_preferes"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Adopt_portions">
+  <rdf:type rdf:resource="#AdoptionStrategie"/>
+  <deStrategie rdf:resource="#Strat_portions"/>
+  <nbJours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</nbJours>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Fact1">
+  <rdf:type rdf:resource="#Choc"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">choc</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Perte d'emploi</description>
+  <degreInfluence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</degreInfluence>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Fact2">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">agricole</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mauvaise récolte</description>
+  <degreInfluence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</degreInfluence>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Fact3">
+  <rdf:type rdf:resource="#FacteurVulnerabilite"/>
+  <categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sanitaire</categorie>
+  <description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maladie</description>
+  <degreInfluence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</degreInfluence>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Eval_M04">
+  <rdf:type rdf:resource="#Evaluation"/>
+  <concerne rdf:resource="#M04"/>
+  <comprend rdf:resource="#M04_Mes_SCA"/>
+  <comprend rdf:resource="#M04_Mes_HFIAS"/>
+  <comprend rdf:resource="#M04_Mes_rCSI"/>
+  <prendEnCompte rdf:resource="#M04_Fact3"/>
+  <prendEnCompte rdf:resource="#M04_Fact1"/>
+  <prendEnCompte rdf:resource="#M04_Fact2"/>
+  <applique rdf:resource="#R8"/>
+  <applique rdf:resource="#R2"/>
+  <applique rdf:resource="#R3"/>
+  <applique rdf:resource="#R9"/>
+  <applique rdf:resource="#R4"/>
+  <applique rdf:resource="#R5"/>
+  <applique rdf:resource="#R7"/>
+  <determine rdf:resource="#Eleve"/>
+  <propose rdf:resource="#Rec_niveau_Eleve"/>
+  <propose rdf:resource="#Rec_facteur_agricole"/>
+  <propose rdf:resource="#Rec_facteur_choc"/>
+  <propose rdf:resource="#Rec_facteur_sanitaire"/>
+  <dateEvaluation rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateEvaluation>
+  <methode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Règles R1-R9 (regles.json)</methode>
+  <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ménage M04 : niveau Élevé. Mesures : SCA=40 (classe 1), HFIAS=5 (classe 2), rCSI=6 (classe 2). Facteurs : choc (degré 3), agricole (degré 3), sanitaire (degré 3). Règles déclenchées : R2, R3, R4, R5, R7, R8, R9.</justification>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Mes_SCA">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_SCA"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Mes_HFIAS">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_HFIAS"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#M04_Mes_rCSI">
+  <rdf:type rdf:resource="#MesureIndicateur"/>
+  <porteSur rdf:resource="#Ind_rCSI"/>
+  <valeur rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6.0</valeur>
+  <classe rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</classe>
+  <dateMesure rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-09T00:00:00.000</dateMesure>
+</owl:NamedIndividual>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Menage"/>
+    <rdf:Description rdf:about="#Individu"/>
+    <rdf:Description rdf:about="#Quartier"/>
+    <rdf:Description rdf:about="#CaracteristiqueSocioeconomique"/>
+    <rdf:Description rdf:about="#Ressource"/>
+    <rdf:Description rdf:about="#FacteurVulnerabilite"/>
+    <rdf:Description rdf:about="#StrategieAdaptation"/>
+    <rdf:Description rdf:about="#AdoptionStrategie"/>
+    <rdf:Description rdf:about="#Assistance"/>
+    <rdf:Description rdf:about="#IndicateurAlimentaire"/>
+    <rdf:Description rdf:about="#MesureIndicateur"/>
+    <rdf:Description rdf:about="#Evaluation"/>
+    <rdf:Description rdf:about="#Regle"/>
+    <rdf:Description rdf:about="#NiveauVulnerabilite"/>
+    <rdf:Description rdf:about="#Recommandation"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+
+</rdf:RDF>
